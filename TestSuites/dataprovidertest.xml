@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+	<groups>
+	<run>
+	<include name="dataprovideruses"></include>
+	</run>
+	</groups> 
+	 <test thread-count="5" name="LoginAndPageValidation">
+    <classes>
+      <class name="orangehrm.LoginPageTest"/>
+            
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" name="Authoriization">
+    <classes>
+      <class name="orangehrm.ErrorValidationForLogin"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

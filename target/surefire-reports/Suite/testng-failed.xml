@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="orangehrm.testcomponentes.Listeners"/>
+    <listener class-name="orangehrm.testcomponentes.RetryListener"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="Authoriization(failed)" verbose="0">
+    <classes>
+      <class name="orangehrm.ErrorValidationForLogin">
+        <methods>
+          <include name="launchApplication"/>
+          <include name="submitOrderLogi"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- orangehrm.ErrorValidationForLogin -->
+    </classes>
+  </test> <!-- Authoriization(failed) -->
+  <test thread-count="5" parallel="tests" name="LoginAndPageValidation(failed)" verbose="0">
+    <classes>
+      <class name="orangehrm.LoginPageTest">
+        <methods>
+          <include name="submitOrderLogin" invocation-numbers="1"/>
+          <include name="launchApplication"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- orangehrm.LoginPageTest -->
+    </classes>
+  </test> <!-- LoginAndPageValidation(failed) -->
+</suite> <!-- Failed suite [Suite] -->

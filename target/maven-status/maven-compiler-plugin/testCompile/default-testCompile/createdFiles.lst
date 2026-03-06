@@ -1,0 +1,10 @@
+orangehrm\ErrorValidationForLogin.class
+orangehrm\data\DataReader.class
+orangehrm\testcomponentes\RetryListener.class
+orangehrm\testcomponentes\Listeners.class
+orangehrm\LoginPageTest.class
+orangehrm\data\DataReader$1.class
+orangehrm\testcomponentes\BaseTest$1.class
+orangehrm\testcomponentes\Retry.class
+orangehrm\testcomponentes\BaseTest.class
+orangehrm\StandAlone.class
